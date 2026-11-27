@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyline Courier — a flight game</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<canvas id="hud"></canvas>
+
+<div id="title" class="overlay">
+  <div class="title-card">
+    <div class="kicker">MAKE.FUN · BEST FLIGHT GAME</div>
+    <h1>SKYLINE<br>COURIER</h1>
+    <p class="tagline">One island, two strips, three sorties. Fly the rings, mind the
+    fuel, and bring her home in one piece.</p>
+    <div class="missions">
+      <button class="mission" data-mission="0">
+        <span class="mission-key">1</span>
+        <span class="mission-name">Ring Run</span>
+        <span class="mission-desc">8 rings around the island. Quick passes build a combo.</span>
+      </button>
+      <button class="mission" data-mission="1">
+        <span class="mission-key">2</span>
+        <span class="mission-name">Island Hop</span>
+        <span class="mission-desc">4 rings north, then land on the far strip. Smooth counts.</span>
+      </button>
+      <button class="mission" data-mission="2">
+        <span class="mission-key">3</span>
+        <span class="mission-name">Storm Timer</span>
+        <span class="mission-desc">10 rings, 180 seconds, tight fuel. Rings buy time.</span>
+      </button>
+    </div>
+    <button id="free-flight" class="ghost">Free flight — just fly (0)</button>
+    <div class="controls">
+      <span><b>W / S</b> throttle</span>
+      <span><b>↑ ↓</b> climb / dive</span>
+      <span><b>← →</b> bank &amp; turn</span>
+      <span><b>Drag</b> steer</span>
+      <span><b>Wheel</b> throttle</span>
+      <span><b>G</b> gear</span>
+      <span><b>F</b> flaps</span>
+      <span><b>P</b> pause</span>
+      <span><b>M</b> mute</span>
+    </div>
+    <p class="fine">A fully offline game. No network, no accounts, no ads —
+    just you, the island and the fuel gauge.</p>
+  </div>
+</div>
+
+<div id="end" class="overlay hidden">
+  <div class="title-card">
+    <h1 id="end-title">CRASHED</h1>
+    <div id="end-lines" class="end-lines"></div>
+    <div id="end-score" class="end-score">SCORE 0</div>
+    <div class="end-buttons">
+      <button id="retry" class="mission">Fly it again (R)</button>
+      <button id="play-again" class="ghost">Back to the hangar</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
